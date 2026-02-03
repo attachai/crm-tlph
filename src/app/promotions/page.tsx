@@ -2,7 +2,10 @@ import { PageHeader } from "@/components/PageHeader";
 import { Container } from "@/components/Container";
 import { Card, CardContent, CardHeader } from "@/components/Card";
 
-export const metadata = { title: "แพ็กเกจและโปรโมชั่น" };
+export const metadata = {
+  title: "แพ็กเกจและโปรโมชั่น",
+  description: "แพ็กเกจและโปรโมชั่นพิเศษสำหรับสัตว์เลี้ยง โรงพยาบาลสัตว์ทองหล่อ",
+};
 
 const categories = [
   "รักษา/ตรวจสุขภาพ",

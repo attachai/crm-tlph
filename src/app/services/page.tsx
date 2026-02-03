@@ -3,7 +3,10 @@ import { PageHeader } from "@/components/PageHeader";
 import { Container } from "@/components/Container";
 import { Card, CardContent, CardHeader } from "@/components/Card";
 
-export const metadata = { title: "บริการ" };
+export const metadata = {
+  title: "บริการ",
+  description: "รวมบริการทั้งหมดของโรงพยาบาลสัตว์ทองหล่อ ค้นหาแพทย์ ทำนัดหมาย และเพ็ทแคร์",
+};
 
 const links = [
   { title: "ค้นหาแพทย์", href: "/services/doctors", desc: "ค้นหาแพทย์และตารางออกตรวจ" },

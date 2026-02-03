@@ -16,7 +16,10 @@ const categorySlugMap: Record<string, string> = {
   "โรคที่พบบ่อยในสัตว์เลี้ยง": "common-diseases-in-pets",
 };
 
-export const metadata = { title: "บทความ" };
+export const metadata = {
+  title: "บทความ",
+  description: "บทความสุขภาพสัตว์เลี้ยง ความรู้และข้อมูลที่เป็นประโยชน์สำหรับเจ้าของสัตว์เลี้ยง จากทีมสัตวแพทย์ผู้เชี่ยวชาญ",
+};
 
 export default function ArticlesPage() {
 
